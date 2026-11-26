@@ -1,0 +1,14 @@
+[project]
+name = "agent-tool-design"
+version = "0.1.0"
+description = "agent tool design"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.0",
+    "langchain-ollama>=1.1.0",
+    "langgraph>=1.2.22",
+    "openai>=3.57.0",
+    "python-dotenv>=1.2.4",
+]
